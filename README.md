@@ -1,16 +1,26 @@
-## Hi there 👋
+# Good morning, I'm JasonEllison399 🙌
 
-<!--
-**JasonEllison399/JasonEllison399** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student. Making bits behave.
 
-Here are some ideas to get you started:
+### What I'm up to
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Learning R and Kotlin
+- 📍 Around Belfast, UK
+- 🧪 Exploring debugging
+
+### Who am I
+
+- 📍 Based in Belfast, UK
+- 🗣️ Learning Italian & Mandarin
+- ⚡ Enjoys yoga
+- 🔭 Currently building a data pipeline
+
+### Toolbox
+
+- Elixir
+- Python & Django
+- C#
+- Python & PyTorch
+- Python & FastAPI
+- Swift & iOS
+- Python & SQL
